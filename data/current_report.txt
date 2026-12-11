@@ -3,7 +3,7 @@ S&P 500 HISTORICAL CYCLE ATLAS
 ========================================================================
 
 Data: 2026-12-01
-S&P 500: 7,258.07
+S&P 500: 7,046.57
 
 DIAGNÓSTICO DO CICLO
 ------------------------------------------------------------------------
@@ -28,21 +28,21 @@ Valuation         : EXTREME_TOP_5 | RISCO ELEVADO | O valuation está entre os n
 Momentum          : POSITIVE | FAVORÁVEL | O momentum permanece positivo.
 Trabalho          : STABLE | FAVORÁVEL | O mercado de trabalho permanece estável.
 Indústria         : EXPANSION | FAVORÁVEL | A produção industrial está em expansão.
-Inflação          : MODERATE | NEUTRO | Estado atual: MODERATE.
+Inflação          : STABLE_OR_FALLING | NEUTRO | Estado atual: STABLE_OR_FALLING.
 Política monetária: NEUTRAL | NEUTRO | Estado atual: NEUTRAL.
 Curva de juros    : FLAT_POSITIVE | NEUTRO | A curva está positiva, porém ainda pouco inclinada.
 
 MERCADO
 ------------------------------------------------------------------------
-Drawdown         : -5.57%
-Momentum 12m     : 6.03%
+Drawdown         : -8.32%
+Momentum 12m     : 2.94%
 Idade do bull    : 4.25 anos
-Retorno do bull  : 102.42%
+Retorno do bull  : 96.52%
 
 VALUATION
 ------------------------------------------------------------------------
-CAPE             : 38.27
-Percentil CAPE   : 96.97%
+CAPE             : 37.16
+Percentil CAPE   : 96.13%
 Classificação    : EXTREME_TOP_5
 
 MACRO & MONETÁRIO
@@ -50,8 +50,8 @@ MACRO & MONETÁRIO
 Fed Funds        : 3.88%
 Fed Δ12m         : +0.00 p.p.
 Curva 10Y-2Y     : +0.29 p.p.
-Inflação YoY     : 3.72%
-Inflação Δ6m     : +0.43 p.p.
+Inflação YoY     : 3.73%
+Inflação Δ6m     : -0.43 p.p.
 Desemprego       : 4.00%
 Sahm             : -0.03
 Produção ind. YoY: +1.66%
@@ -63,7 +63,7 @@ Momentum        : POSITIVE
 Drawdown        : NORMAL
 Labor           : STABLE
 Industrial      : EXPANSION
-Inflation       : MODERATE
+Inflation       : STABLE_OR_FALLING
 Monetary        : NEUTRAL
 Yield curve     : FLAT_POSITIVE
 
@@ -74,7 +74,7 @@ EVIDENCE SCORECARD
 ✅ MOMENTUM | POSITIVE | MODERATE
 ✅ LABOR | STABLE | STRONG
 ✅ INDUSTRIAL | EXPANSION | MODERATE
-• INFLATION | MODERATE | MODERATE
+• INFLATION | STABLE_OR_FALLING | MODERATE
 ✅ MONETARY | NEUTRAL | MODERATE
 • YIELD_CURVE | FLAT_POSITIVE | MODERATE
 
