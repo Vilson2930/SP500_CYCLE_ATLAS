@@ -3,7 +3,7 @@ S&P 500 HISTORICAL CYCLE ATLAS
 ========================================================================
 
 Data: 2026-12-01
-S&P 500: 7,345.59
+S&P 500: 7,314.55
 
 DIAGNÓSTICO DO CICLO
 ------------------------------------------------------------------------
@@ -34,15 +34,15 @@ Curva de juros    : FLAT_POSITIVE | NEUTRO | A curva está positiva, porém aind
 
 MERCADO
 ------------------------------------------------------------------------
-Drawdown         : -4.43%
-Momentum 12m     : 7.31%
+Drawdown         : -4.83%
+Momentum 12m     : 6.85%
 Idade do bull    : 4.25 anos
-Retorno do bull  : 104.86%
+Retorno do bull  : 104.00%
 
 VALUATION
 ------------------------------------------------------------------------
-CAPE             : 38.50
-Percentil CAPE   : 97.06%
+CAPE             : 38.04
+Percentil CAPE   : 96.97%
 Classificação    : EXTREME_TOP_5
 
 MACRO & MONETÁRIO
