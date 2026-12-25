@@ -41,8 +41,8 @@ Retorno do bull  : 107.24%
 
 VALUATION
 ------------------------------------------------------------------------
-CAPE             : 38.19
-Percentil CAPE   : 96.97%
+CAPE             : 38.46
+Percentil CAPE   : 97.31%
 Classificação    : EXTREME_TOP_5
 
 MACRO & MONETÁRIO
